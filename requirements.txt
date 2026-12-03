@@ -1,0 +1,7 @@
+pandas
+numpy
+requests
+streamlit>=1.40
+streamlit-folium>=0.23
+folium>=0.17
+pytest
